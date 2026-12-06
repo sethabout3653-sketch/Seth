@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
+    "build": "echo 'No build step needed - Worker JS runs directly'",
     "dev": "wrangler dev",
     "deploy": "wrangler publish",
     "lint": "eslint .",
