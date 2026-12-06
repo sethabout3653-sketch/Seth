@@ -1,0 +1,8 @@
+name = "movies-app"
+
+[vars]
+TMDB_API_KEY = "e378bd904d6b4952f9261f8f27882a9c"
+
+[build]
+worker = "src/worker.js"
+assets = "dist"
